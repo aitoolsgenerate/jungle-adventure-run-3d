@@ -24,7 +24,7 @@ jobs:
       - name: Install and Build
         run: |
           npm install
-          npm run build
+          npx vite build
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

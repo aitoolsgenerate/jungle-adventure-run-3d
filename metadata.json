@@ -1,0 +1,6 @@
+{
+  "name": "Jungle Adventure Run 3D",
+  "description": "A 3D endless runner adventure game through ancient jungle temples, rivers, and caves while escaping a giant guardian monster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
